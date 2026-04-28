@@ -131,6 +131,6 @@ The focus is on understanding ML pipelines, limitations, and real-world challeng
 ## Check this out
 
 Enjoyed reading the README ?  
-Make sure to check out the [Project Report](https://github.com/anish-sethi-12122/AI-Resume-Screening-Pipeline/blob/main/Project_Report.docx)
+Make sure to check out the [Project Report](https://github.com/Anish-Sethi-12122/AI-Resume-Screening-Pipeline/blob/main/Project_Report.pdf)
 
 ⭐ If you found this interesting, feel free to star the repo!
